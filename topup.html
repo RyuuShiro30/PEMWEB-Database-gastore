@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>GAStore</title>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">GAStore</div>
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="topup.html">Top up</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+        <!-- SEARCH BAR -->
+        <div class="searching-game">
+            <input type="text" id="searchInput" onkeyup="searchGames()" placeholder="Search for games...">
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-border" id="games">
+        <h2 class="section-title">ALL GAMES</h2>
+        <div class="container">
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/free-fire')">
+                <img src="img/freefire.jpg" alt="Free Fire">
+                <div class="card-title">Free Fire</div>
+            </div>
+
+            <div class="card"
+                onclick="bukaLink('https://www.midasbuy.com/coda/id/buy/pubgm?from=__mds_buy_coda.codashop_id')">
+                <img src="img/pubg.jpg" alt="PUBG Mobile">
+                <div class="card-title">PUBG Mobile</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/genshin-impact')">
+                <img src="img/genshin-impact.jpg" alt="Genshin Impact">
+                <div class="card-title">Genshin Impact</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/honkai-star-rail')">
+                <img src="img/honkai-star-rail-logo.png" alt="Honkai Star Rail">
+                <div class="card-title">Honkai Star Rail</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/magic-chess-go-go')">
+                <img src="img/mcgg.webp" alt="Magic Chess: Go Go">
+                <div class="card-title">Magic Chess: Go Go</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/valorant')">
+                <img src="img/valorant.jpg" alt="Valorant">
+                <div class="card-title">Valorant</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/call-of-duty-mobile')">
+                <img src="img/codm.jpg" alt="Call of Duty Mobile">
+                <div class="card-title">Call of Duty Mobile</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/zenless-zone-zero')">
+                <img src="img/zzz.webp" alt="Zenless Zone Zero">
+                <div class="card-title">Zenless Zone Zero</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/league-of-legends-wild-rift')">
+                <img src="img/lolwildrift.jpg" alt="League of Legends">
+                <div class="card-title">League of Legends: Wild Rift</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/super-sus')">
+                <img src="img/supersus.jpg" alt="Super Sus">
+                <div class="card-title">Super Sus</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/honor-of-kings')">
+                <img src="img/hok.webp" alt="Honor of Kings">
+                <div class="card-title">Honor of Kings</div>
+            </div>
+
+            <div class="card" onclick="bukaLink('https://www.codashop.com/id-id/free-fire-max')">
+                <img src="img/ffmax.jpg" alt="Free Fire Max">
+                <div class="card-title">Free Fire Max</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>

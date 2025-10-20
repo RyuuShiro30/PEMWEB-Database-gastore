@@ -1,0 +1,255 @@
+/* HOME SECTION */
+.home-section {
+    height: 80vh;
+    /* tinggi layar agar seimbang */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* TEKS UTAMA */
+.welcome-text h1 {
+    font-size: 35PX;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    color: #fff;
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+}
+
+/* TEKS DESKRIPSI */
+.welcome-text p {
+    font-size: 20PX;
+    color: #ddd;
+    max-width: 600px;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to top, black 50%, red 100%);
+    color: white;
+    text-align: left;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111;
+    padding: 20px 60px 20px 40px;
+    border-bottom: 2px solid red;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: auto;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: red;
+}
+
+h1 {
+    padding: 20px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.searching-game h2 {
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.searching-game input {
+    width: 260px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background-color: #111;
+    color: white;
+    box-shadow: 0 0px 10px rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+    margin-right: 10px;
+}
+
+.searching-game input:focus {
+    box-shadow: 0 0 10px red;
+}
+
+.section-title {
+    font-size: 35px;
+    font-weight: 750;
+    color: white;
+    padding-left: 20px;
+    border-left: 5px solid red;
+    display: inline-block;
+}
+
+.main-border {
+    border: 3px solid red;
+    border-radius: 15px;
+    margin: 20px auto;
+    padding: 30px;
+    background: black;
+    max-width: 900px;
+    width: 90%;
+    box-shadow: grey;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 0;
+    margin-top: 120px;
+}
+
+.section-title {
+    font-size: 35px;
+    font-weight: 750;
+    color: white;
+    padding-left: 20px;
+    border-left: 5px solid red;
+    display: inline-block;
+    text-align: left;
+    align-self: flex-start;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 900px;
+    margin-left: 0;
+    margin-right: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+.card {
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-title {
+    padding: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    background: #1a1a40;
+}
+
+/* ===== FOOTER SECTION ===== */
+.footer {
+    background-color: black;
+    border-top: 2px solid red;
+    margin-top: 80px;
+    padding: 40px 0 20px 0;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.footer-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-left img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid red;
+    margin-bottom: 10px;
+}
+
+.footer-left h2 {
+    margin: 0;
+    color: white;
+    font-size: 20px;
+}
+
+.footer-right {
+    flex: 2;
+    max-width: 600px;
+}
+
+.footer-right h3 {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-top: 0px;
+}
+
+.footer-right p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: justify;
+}
